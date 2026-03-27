@@ -1,0 +1,77 @@
+/* colors and fonts */
+body {
+    background: rgb(230, 230, 230);
+    color: rgb(30, 30, 30);
+    font-family: "Nunito", sans-serif;
+    font-size: 16px;
+    font-weight: 300;
+}
+h1, h2, h3 {
+    font-family: "Poppins", sans-serif;
+    padding: 10px 20px;
+}
+h1 {
+    color: #1A535C;
+    font-size: 26px;
+}
+h2 {
+    color: #2CA6A4;
+    font-size: 20px;
+}
+a {
+    text-decoration: none;
+    color: blue;
+    font-weight: bold;
+}
+a:hover {
+    color: pink;
+}
+.container {
+    width: 700px;
+    margin: 40px auto;
+}
+.card-white {
+    background-color: white;
+    padding: 20px 40px 40px;
+    box-shadow: 0px 10px 30px rgba(0,0,0,0.1);
+    border-radius: 4px;
+    margin: 20px 0;
+    text-align: center;
+}
+.img-circle {
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+}
+.btn-blue {
+    background-color:  #1A535C;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 4px;
+    display: inline-block;
+}
+.btn-blue:hover {
+    background-color: #9DD9D2;
+    color: white;
+}
+.list-inline {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    list-style: none;
+}
+.list-inline li {
+    padding: 10px;
+}
+.list-inline i {
+    font-size: 25px;
+    color: rgb(30, 30, 30);
+}
+.list-inline i:hover {
+    color: #9DD9D2;
+}
+#introduction p {
+    margin-bottom: 40px;
+}
